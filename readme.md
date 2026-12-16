@@ -306,6 +306,7 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 *Virtualization tools.*
 
+- [Gold VM Manager](https://goldvmmanager.com) - macOS GUI for provisioning and managing Tart VMs on Apple Silicon, built for AI coding agents.
 - [Kimchi](https://github.com/kimchi-project/kimchi) - An HTML5 management interface for KVM.
 - [Mech](https://github.com/ColdHeat/mech) - Easy command-line virtual machines.
 - [vagrant-veertu](https://github.com/veertuinc/vagrant-veertu) - Vagrant plugin for veertu.
