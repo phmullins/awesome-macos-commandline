@@ -51,6 +51,7 @@ A curated list of fantastically awesome command-line software for macOS. This li
 - [mpd](https://www.musicpd.org/) - A flexible, powerful, server-side application for playing music.
 - [mpc](https://www.musicpd.org/clients/mpc/) - A solid, lightweight, simple mpd client, written in C.
 - [ncmpc](https://www.musicpd.org/clients/ncmpc/) - ncmpc is a fully featured MPD client.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [switchaudio](https://github.com/deweller/switchaudio-osx) - Change the audio source for macOS.
 
 ### Automation
